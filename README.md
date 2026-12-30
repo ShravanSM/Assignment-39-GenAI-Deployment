@@ -33,7 +33,7 @@ The application was successfully deployed on Streamlit Community Cloud.
 
 **Live Application:**
 
-https://assignment-39-genai-deployment-fmqefg7gl84pzgihaeen5e.streamlit.app/
+https://assignment-39-genai-deployment-7ozvbubfmbgpf2fahhporb.streamlit.app/
 
 The live application was tested successfully. It accepts user prompts and generates AI-powered responses using the Groq API.
 
