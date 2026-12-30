@@ -2,18 +2,19 @@
 
 ## Project Overview
 
-This project is a GenAI-powered Coding Assistant built using Python, Streamlit, and the Groq API.
+A GenAI-powered Coding Assistant built using Python, Streamlit, and the Groq API.
 
-The application helps users:
+The application helps users generate, explain, debug, and optimize Python code using AI.
 
-- Generate Python code.
-- Explain existing code.
-- Debug Python code.
-- Optimize code.
+### Technology Stack
 
-**Model:** `openai/gpt-oss-20b`  
-**Framework:** Streamlit  
-**AI Provider:** Groq
+- Python
+- Streamlit
+- Groq API
+- GitHub
+- Hugging Face Spaces
+
+**AI Model:** `openai/gpt-oss-20b`
 
 ## Project Structure
 
@@ -29,37 +30,51 @@ Assignment-39/
 
 **Status: Completed**
 
-The application was successfully deployed on Streamlit Community Cloud.
+The GenAI Coding Assistant was successfully deployed on Streamlit Community Cloud.
 
 **Live Application:**
 
 https://assignment-39-genai-deployment-7ozvbubfmbgpf2fahhporb.streamlit.app/
 
-The live application was tested successfully. It accepts user prompts and generates AI-powered responses using the Groq API.
+### Features
+
+- Generate Python Code
+- Explain Existing Code
+- Debug Python Programs
+- Optimize Code
+
+The live application was tested successfully. It accepts user prompts and generates AI responses using the Groq API.
 
 ## Task 2: Deployment on Hugging Face Spaces
 
-**Status: Not completed as an interactive deployment**
+**Status: Static Space Published**
 
-Hugging Face Spaces was explored as an alternative deployment platform.
+The project was published on Hugging Face Spaces using the Static SDK.
 
-The available free account does not support the required interactive Docker-based Streamlit hosting. This deployment requires a PRO subscription.
+**Hugging Face Space:**
 
-To avoid additional costs, the interactive Hugging Face deployment was not pursued.
+[https://huggingface.co/spaces/shravansm24/genai-coding-assistant]
 
-The working interactive application remains available through Streamlit Community Cloud.
+The Space contains:
+
+- Project title and description.
+- Application features.
+- Technology stack.
+- Link to the interactive Streamlit application.
+
+The Static Space serves as a project showcase. Interactive AI generation is provided through the Streamlit Cloud deployment.
 
 ## Task 3: Comparison of Deployment Platforms
 
 ### 1. Streamlit Community Cloud vs Hugging Face Spaces
 
-| Feature                     | Streamlit Community Cloud     | Hugging Face Spaces                    |
-| --------------------------- | ----------------------------- | -------------------------------------- |
-| Main purpose                | Deploy Streamlit applications | Host and share ML/AI applications      |
-| Streamlit support           | Direct support                | Docker-based setup                     |
-| Free hosting                | Yes, with limits              | Depends on Space type and account plan |
-| Interactive AI applications | Yes                           | Yes, with supported compute            |
-| GitHub integration          | Yes                           | Yes                                    |
+| Feature                     | Streamlit Community Cloud     | Hugging Face Spaces                  |
+| --------------------------- | ----------------------------- | ------------------------------------ |
+| Main purpose                | Deploy Streamlit applications | Host and showcase AI/ML applications |
+| GitHub integration          | Yes                           | Yes                                  |
+| Streamlit support           | Direct support                | Docker-based setup                   |
+| Static hosting              | Not its main purpose          | Yes                                  |
+| Interactive AI applications | Yes                           | Yes, with supported compute          |
 
 ### 2. Pros and Cons
 
@@ -67,7 +82,7 @@ The working interactive application remains available through Streamlit Communit
 
 Pros:
 
-- Easy deployment from GitHub.
+- Easy deployment using GitHub.
 - Direct support for Streamlit applications.
 - Free hosting option.
 - Simple secrets management.
@@ -81,10 +96,10 @@ Cons:
 
 Pros:
 
-- Useful platform for sharing AI and ML projects.
-- GitHub integration.
+- Useful for sharing AI and ML projects.
 - Supports different application types.
-- Useful for showcasing machine learning models.
+- GitHub integration.
+- Good platform for showcasing AI projects.
 
 Cons:
 
@@ -93,13 +108,13 @@ Cons:
 
 ### 3. When to Use Which Platform
 
-- Use Streamlit Community Cloud for quickly deploying interactive Streamlit applications.
-- Use Hugging Face Spaces for showcasing AI/ML applications, models, and demos.
+- Use Streamlit Community Cloud for deploying interactive Streamlit applications.
+- Use Hugging Face Spaces for showcasing AI/ML projects, models, and application demos.
 
 ## Conclusion
 
 The GenAI Coding Assistant was successfully deployed and tested on Streamlit Community Cloud.
 
-Hugging Face Spaces was evaluated, but interactive deployment was not completed because of the account's free-plan limitations.
+The project was also published on Hugging Face Spaces as a Static Space showcase, linking users to the interactive application.
 
-The project demonstrates how a GenAI application can be deployed and made accessible online.
+This assignment demonstrates the deployment and presentation of a GenAI application using cloud platforms.
