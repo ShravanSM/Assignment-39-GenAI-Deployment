@@ -1,153 +1,105 @@
-# Assignment 38: CodeLlama with Ollama
+# Assignment 39: GenAI App Deployment
 
 ## Project Overview
 
-This project builds a local AI Coding Assistant using CodeLlama, Ollama, Python and Streamlit.
+This project is a GenAI-powered Coding Assistant built using Python, Streamlit, and the Groq API.
 
-The application supports:
-- Python code generation
-- Code explanation
-- Debugging assistance
-- Code optimization suggestions
+The application helps users:
 
-## Technologies Used
+- Generate Python code.
+- Explain existing code.
+- Debug Python code.
+- Optimize code.
 
-- Python
-- Ollama
-- CodeLlama 7B
-- Streamlit
-- Ollama Python Library
+**Model:** `openai/gpt-oss-20b`  
+**Framework:** Streamlit  
+**AI Provider:** Groq
 
 ## Project Structure
 
 ```text
-Assignment-38/
+Assignment-39/
 │
 ├── app.py
 ├── requirements.txt
 └── README.md
 ```
 
-# PART 1 – Working with CodeLlama and Ollama
+## Task 1: Deployment on Streamlit Community Cloud
 
-## Task 1 – Setup Verification
+**Status: Completed**
 
-- Installed Ollama.
-- Downloaded the CodeLlama 7B model using:
+The application was successfully deployed on Streamlit Community Cloud.
 
-```powershell
-ollama pull codellama:7b
-```
+**Live Application:**
 
-- Verified the downloaded model using:
+https://assignment-39-genai-deployment-fmqefg7gl84pzgihaeen5e.streamlit.app/
 
-```powershell
-ollama list
-```
+The live application was tested successfully. It accepts user prompts and generates AI-powered responses using the Groq API.
 
-- Successfully executed CodeLlama using:
+## Task 2: Deployment on Hugging Face Spaces
 
-```powershell
-ollama run codellama:7b
-```
+**Status: Not completed as an interactive deployment**
 
-- Tested the model by asking it to generate a Python function to check prime numbers.
+Hugging Face Spaces was explored as an alternative deployment platform.
 
-The model successfully generated the function and provided test cases.
+The available free account does not support the required interactive Docker-based Streamlit hosting. This deployment requires a PRO subscription.
 
-## Task 2 – Basic CodeLlama Interaction
+To avoid additional costs, the interactive Hugging Face deployment was not pursued.
 
-- Connected Python with Ollama using the Ollama Python package.
-- Sent prompts to the CodeLlama model.
-- Generated Python code.
-- Explained existing Python code.
-- Printed model responses.
+The working interactive application remains available through Streamlit Community Cloud.
 
-## Task 3 – Code Assistant Features
+## Task 3: Comparison of Deployment Platforms
 
-Created four Python functions:
+### 1. Streamlit Community Cloud vs Hugging Face Spaces
 
-1. `generate_code()` – Generates Python code from user requests.
-2. `explain_code()` – Explains Python code in simple words.
-3. `debug_code()` – Identifies errors and suggests corrections.
-4. `optimize_code()` – Suggests improvements to existing code.
+| Feature                     | Streamlit Community Cloud     | Hugging Face Spaces                    |
+| --------------------------- | ----------------------------- | -------------------------------------- |
+| Main purpose                | Deploy Streamlit applications | Host and share ML/AI applications      |
+| Streamlit support           | Direct support                | Docker-based setup                     |
+| Free hosting                | Yes, with limits              | Depends on Space type and account plan |
+| Interactive AI applications | Yes                           | Yes, with supported compute            |
+| GitHub integration          | Yes                           | Yes                                    |
 
-# PART 2 – Building CodeLlama Application
+### 2. Pros and Cons
 
-## Task 4 – Streamlit Code Assistant Application
+**Streamlit Community Cloud**
 
-Built a Streamlit application with:
+Pros:
 
-- Text area for entering prompts or Python code.
-- Dropdown for selecting the task type.
-- Submit button for processing requests.
-- Display area for CodeLlama responses.
-- Error handling for connection issues.
+- Easy deployment from GitHub.
+- Direct support for Streamlit applications.
+- Free hosting option.
+- Simple secrets management.
 
-Tested the four features:
-- Generate Code
-- Explain Code
-- Debug Code
-- Optimize Code
+Cons:
 
-## Task 5 – Prompt Engineering
+- Resource and usage limits.
+- Applications may sleep when inactive.
 
-Created separate prompt templates for all four assistant features.
+**Hugging Face Spaces**
 
-The prompts instruct CodeLlama to provide:
-- Clear responses
-- Structured explanations
-- Readable Python code
-- Error identification and corrections
-- Code improvement suggestions
+Pros:
 
-## Observations
+- Useful platform for sharing AI and ML projects.
+- GitHub integration.
+- Supports different application types.
+- Useful for showcasing machine learning models.
 
-### 1. Why is Ollama useful for running CodeLlama locally?
+Cons:
 
-Ollama allows us to download and run language models on our local computer. It provides a simple way to interact with models without depending on a cloud-based API.
+- Hosting options depend on the selected SDK and account plan.
+- Interactive Docker-based Streamlit hosting requires a paid plan for personal accounts.
 
-### 2. What is the role of prompt engineering?
+### 3. When to Use Which Platform
 
-Prompt engineering helps guide the model to perform specific tasks. Clear instructions improve the structure, readability and relevance of generated responses.
-
-### 3. What are the advantages of a coding assistant?
-
-A coding assistant helps developers generate code, understand existing code, identify possible errors and improve code quality.
-
-## How to Run the Application
-
-### Step 1 – Install Dependencies
-
-```powershell
-py -3.14 -m pip install -r requirements.txt
-```
-
-### Step 2 – Start Ollama
-
-Make sure Ollama is running.
-
-### Step 3 – Verify the Model
-
-```powershell
-ollama list
-```
-
-Ensure that `codellama:7b` is available.
-
-### Step 4 – Run Streamlit
-
-```powershell
-py -3.14 -m streamlit run app.py
-```
-
-### Step 5 – Use the Application
-
-1. Select the required task.
-2. Enter a prompt or Python code.
-3. Click Submit.
-4. View the CodeLlama response.
+- Use Streamlit Community Cloud for quickly deploying interactive Streamlit applications.
+- Use Hugging Face Spaces for showcasing AI/ML applications, models, and demos.
 
 ## Conclusion
 
-This assignment demonstrates how to build a local AI Coding Assistant using CodeLlama and Ollama. It combines Python, prompt engineering and Streamlit to provide code generation, explanation, debugging and optimization features.
+The GenAI Coding Assistant was successfully deployed and tested on Streamlit Community Cloud.
+
+Hugging Face Spaces was evaluated, but interactive deployment was not completed because of the account's free-plan limitations.
+
+The project demonstrates how a GenAI application can be deployed and made accessible online.
